@@ -1,12 +1,11 @@
 [package]
 name = "mixedradix_macros"
-version = "1.0.3"
+version = "1.0.4"
 edition = "2024"
-license = "Apache-2.0"
-repository = "https://github.com/savmlang/mixedradix"
-homepage = "https://github.com/savmlang/mixedradix?tab=readme-ov-file"
-authors = ["Akshanabha Chakraborty <ahqsecret@gmail.com> (@ahqsoftwares)"]
 description = "Please directly use the `mixedradix` crate"
+homepage = "https://github.com/savmlang/mixedradix?tab=readme-ov-file"
+repository = "https://github.com/savmlang/mixedradix"
+license = "Apache-2.0"
 
 [lib]
 proc-macro = true
